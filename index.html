@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FokusKoç — DEHB Dostu Üretkenlik</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="#/" class="brand">
+      <span class="brand-dot"></span>
+      <span class="brand-name">FokusKoç</span>
+    </a>
+    <nav class="nav" id="mainNav">
+      <a href="#/" data-route="/" data-i18n="nav.home">Ana Panel</a>
+      <a href="#/hedefler" data-route="/hedefler" data-i18n="nav.goals">Hedefler</a>
+      <a href="#/odak" data-route="/odak" data-i18n="nav.focus">Odak</a>
+      <a href="#/checkin" data-route="/checkin" data-i18n="nav.checkin">Check-in</a>
+      <a href="#/koc" data-route="/koc" data-i18n="nav.coach">Koç</a>
+      <a href="#/istatistik" data-route="/istatistik" data-i18n="nav.stats">İstatistik</a>
+    </nav>
+    <button id="langToggle" class="lang-btn" aria-label="Dil değiştir">TR / EN</button>
+  </header>
+
+  <main id="app" class="app"></main>
+
+  <footer class="footer">
+    <span data-i18n="footer.tag">Küçük adımlar, büyük değişim. 🌱</span>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="storage.js"></script>
+  <script src="i18n.js"></script>
+  <script src="coach.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
